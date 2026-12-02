@@ -1,0 +1,33 @@
+# Never accidentally commit real personal DNA files or generated reports!
+*.csv
+*.txt
+*.tsv
+*.vcf
+*.vcf.gz
+*.gz
+*.zip
+*_report.html
+report.html
+
+# Keep the synthetic test fixture and documentation files
+!src/tests/sample_myheritage.csv
+!requirements.txt
+
+# Local ClinVar SQLite index (downloaded optionally via --update-db)
+data/*.db
+data/*.db.tmp
+src/data/*.db
+src/data/*.db.tmp
+
+# Python / PyInstaller / OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.spec
+.DS_Store
+Thumbs.db

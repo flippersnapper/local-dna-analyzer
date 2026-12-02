@@ -1,0 +1,903 @@
+{
+  "genome_build": "GRCh37",
+  "strand": "+",
+  "version": "1.2.0",
+  "snps": [
+    {
+      "rsid": "rs4988235",
+      "gene": "MCM6 / LCT",
+      "chromosome": "2",
+      "position_grch37": 136608646,
+      "position_grch38": 135851076,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Lactose Tolerance (Lactase Persistence)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": null,
+      "study_basis": "Lactase persistence regulatory variant (MCM6 -13910C>T); replicated across European and dairy-farming population studies.",
+      "genotypes": {
+        "AA": {
+          "impact": "typical",
+          "label": "Lactose Tolerant",
+          "summary": "Two lactase-persistence alleles; adult lactase expression typically maintained.",
+          "everyday": "You can likely digest milk, cheese, yogurt, and ice cream normally as an adult without genetic lactose issues."
+        },
+        "AG": {
+          "impact": "typical",
+          "label": "Likely Lactose Tolerant",
+          "summary": "Heterozygous lactase persistence (dominant trait); most carriers digest lactose in adulthood.",
+          "everyday": "You can likely digest milk, cheese, yogurt, and ice cream normally as an adult without genetic lactose issues."
+        },
+        "GG": {
+          "impact": "notable",
+          "label": "Primary Adult Lactose Intolerance Predisposition",
+          "summary": "Lactase non-persistence genotype; lactase enzyme production typically declines after childhood.",
+          "everyday": "Milk sugar (lactose) is harder for your gut to break down—regular milk, ice cream, and soft cheese may cause bloating, gas, or cramps. Swap in lactose-free milk, hard aged cheeses (cheddar, parmesan), butter, or Greek yogurt."
+        }
+      }
+    },
+    {
+      "rsid": "rs2187668",
+      "gene": "HLA-DQA1",
+      "chromosome": "6",
+      "position_grch37": 32605884,
+      "position_grch38": 32638107,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Celiac Disease / Gluten Sensitivity (HLA-DQ2.5 Tag)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": null,
+      "study_basis": "HLA-DQ2.5 haplotype tag SNP validated in celiac GWAS cohorts (predominantly European ancestry); sensitive genetic background marker, not standalone diagnostic.",
+      "genotypes": {
+        "CC": {
+          "impact": "typical",
+          "label": "HLA-DQ2.5 Tag Absent",
+          "summary": "Does not carry the primary HLA-DQ2.5 celiac tag allele.",
+          "everyday": "You do not carry this gluten-sensitivity (celiac) gene marker—bread, pasta, and wheat are unlikely to trigger celiac disease via this pathway."
+        },
+        "CT": {
+          "impact": "moderate",
+          "label": "1 Copy of HLA-DQ2.5 Tag",
+          "summary": "Heterozygous HLA-DQ2.5 tag carrier; necessary background factor in most celiac cases, though ~97% of carriers never develop celiac disease.",
+          "everyday": "You carry a gene marker linked to gluten problems (celiac disease). Most people with 1 copy still eat wheat fine, so don't cut gluten if you feel great—but if bread, pasta, or beer causes bloating, stomach pain, fatigue, or brain fog, ask a doctor for a celiac blood test before going gluten-free."
+        },
+        "TT": {
+          "impact": "notable",
+          "label": "2 Copies of HLA-DQ2.5 Tag",
+          "summary": "Homozygous HLA-DQ2.5 tag genotype; elevated genetic susceptibility to celiac disease (predisposition, not a diagnosis).",
+          "everyday": "You have a stronger genetic predisposition to gluten intolerance (celiac disease). Watch for bloating, diarrhea, low iron, or fatigue after eating wheat/barley/rye, and get a simple celiac blood test from your doctor before cutting out gluten."
+        }
+      }
+    },
+    {
+      "rsid": "rs7454108",
+      "gene": "HLA-DQB1",
+      "chromosome": "6",
+      "position_grch37": 32681483,
+      "position_grch38": 32713706,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Celiac Disease / Gluten Sensitivity (HLA-DQ8 Tag)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": null,
+      "study_basis": "HLA-DQ8 haplotype tag SNP replicated in celiac disease case-control studies; effect size and tagging accuracy vary by ancestry.",
+      "genotypes": {
+        "TT": {
+          "impact": "typical",
+          "label": "HLA-DQ8 Tag Absent",
+          "summary": "Does not carry the HLA-DQ8 tag allele.",
+          "everyday": "You do not carry this gluten-sensitivity (celiac) gene marker—bread, pasta, and wheat are unlikely to trigger celiac disease via this pathway."
+        },
+        "CT": {
+          "impact": "moderate",
+          "label": "1 Copy of HLA-DQ8 Tag",
+          "summary": "Heterozygous HLA-DQ8 tag carrier; secondary genetic susceptibility factor for celiac disease.",
+          "everyday": "You carry a secondary gene marker linked to gluten problems (celiac disease). Most carriers still tolerate gluten, so only avoid wheat if you have symptoms—and ask a doctor for a celiac blood test before dropping gluten."
+        },
+        "CC": {
+          "impact": "notable",
+          "label": "2 Copies of HLA-DQ8 Tag",
+          "summary": "Homozygous HLA-DQ8 tag genotype; increased susceptibility to celiac disease.",
+          "everyday": "You carry two copies of a secondary gluten-sensitivity (celiac) marker. Watch for bloating, stomach upset, low iron, or fatigue after eating wheat/barley/rye, and ask a doctor for a celiac blood test before starting a gluten-free diet."
+        }
+      }
+    },
+    {
+      "rsid": "rs713598",
+      "gene": "TAS2R38",
+      "chromosome": "7",
+      "position_grch37": 141673345,
+      "position_grch38": 141973545,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Bitter Taste Perception (PTC/PROP Position 49)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": null,
+      "study_basis": "Classical TAS2R38 PAV/AVI haplotype missense variant (A49P) established across global bitter-taste psychophysics and twin studies.",
+      "genotypes": {
+        "GG": {
+          "impact": "notable",
+          "label": "Strong Bitter Taster (Pro49/Pro49)",
+          "summary": "Two taster alleles on + strand; heightened perception of bitter compounds in broccoli, Brussels sprouts, kale, and dark coffee.",
+          "everyday": "Raw broccoli, kale, Brussels sprouts, dark chocolate, black coffee, and tonic water likely taste extra bitter to you—roasting veggies with olive oil, salt, garlic, or lemon cuts that bitterness."
+        },
+        "CG": {
+          "impact": "moderate",
+          "label": "Intermediate Bitter Taster (Ala49/Pro49)",
+          "summary": "One taster (G) and one non-taster (C) allele; moderate bitter sensitivity.",
+          "everyday": "You taste bitter greens, dark coffee, and grapefruit moderately—most preparation styles should taste balanced."
+        },
+        "CC": {
+          "impact": "typical",
+          "label": "Bitter Non-Taster (Ala49/Ala49)",
+          "summary": "Reduced sensitivity to PTC/PROP bitter compounds at position 49.",
+          "everyday": "Bitter greens (kale, Brussels sprouts), dark roast coffee, and unsweetened cocoa taste milder to you than to 'supertasters', making veggies easier to enjoy plain."
+        }
+      }
+    },
+    {
+      "rsid": "rs1726866",
+      "gene": "TAS2R38",
+      "chromosome": "7",
+      "position_grch37": 141672705,
+      "position_grch38": 141972905,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Bitter Taste Perception (PTC/PROP Position 262)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": null,
+      "study_basis": "Classical TAS2R38 PAV/AVI haplotype missense variant (A262V) established across global bitter-taste sensory studies.",
+      "genotypes": {
+        "GG": {
+          "impact": "notable",
+          "label": "Bitter Taster Alleles (Ala262/Ala262)",
+          "summary": "Homozygous PAV-taster allele (G on + strand); perceives bitter glucosinolates strongly.",
+          "everyday": "Raw broccoli, kale, Brussels sprouts, dark chocolate, black coffee, and tonic water likely taste extra bitter to you—roasting veggies with olive oil, salt, garlic, or lemon cuts that bitterness."
+        },
+        "AG": {
+          "impact": "moderate",
+          "label": "Intermediate Bitter Taster (Val262/Ala262)",
+          "summary": "Heterozygous taster/non-taster at position 262.",
+          "everyday": "You taste bitter greens, dark coffee, and grapefruit moderately—most preparation styles should taste balanced."
+        },
+        "AA": {
+          "impact": "typical",
+          "label": "Bitter Non-Taster Alleles (Val262/Val262)",
+          "summary": "Homozygous AVI non-taster allele (A on + strand); blunted PTC/PROP bitterness perception.",
+          "everyday": "Bitter greens (kale, Brussels sprouts), dark roast coffee, and unsweetened cocoa taste milder to you than to 'supertasters', making veggies easier to enjoy plain."
+        }
+      }
+    },
+    {
+      "rsid": "rs72921001",
+      "gene": "OR6A2",
+      "chromosome": "11",
+      "position_grch37": 6889648,
+      "position_grch38": 6868417,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Cilantro \"Soapy\" Taste Perception",
+      "evidence_level": "Research Association",
+      "clinvar_variation_id": null,
+      "study_basis": "Eriksson et al. (2012) olfactory GWAS (~14,600 participants, predominantly European ancestry); statistical odds shift, not deterministic.",
+      "genotypes": {
+        "CC": {
+          "impact": "moderate",
+          "label": "Higher Odds of Soapy Cilantro Taste",
+          "summary": "Two copies of the C allele near OR6A2 aldehyde olfactory receptors (Eriksson et al. 2012 GWAS: A allele is protective with OR 0.81 per copy).",
+          "everyday": "Fresh cilantro (coriander leaves) is more likely to taste like soap or lotion to you—crushing the leaves into pesto/salsa or swapping in flat-leaf parsley helps."
+        },
+        "AC": {
+          "impact": "typical",
+          "label": "Intermediate Cilantro Perception",
+          "summary": "One copy of the protective A allele; moderate/average odds of soapy perception.",
+          "everyday": "Fresh cilantro is less likely to taste soapy to you—you probably taste it as bright and citrusy."
+        },
+        "AA": {
+          "impact": "typical",
+          "label": "Lower Odds of Soapy Cilantro Taste",
+          "summary": "Two copies of the protective A allele; less likely to detect a soapy flavor in fresh cilantro.",
+          "everyday": "Fresh cilantro is less likely to taste soapy to you—you probably taste it as bright and citrusy."
+        }
+      }
+    },
+    {
+      "rsid": "rs1801133",
+      "gene": "MTHFR",
+      "chromosome": "1",
+      "position_grch37": 11856378,
+      "position_grch38": 11796321,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Folate & Homocysteine Metabolism (C677T)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 3520,
+      "study_basis": "Biochemical enzyme-thermolability assays and large multi-cohort homocysteine/folate studies; clinical impact depends strongly on dietary folate and riboflavin status.",
+      "genotypes": {
+        "GG": {
+          "impact": "typical",
+          "label": "Normal MTHFR Activity (677CC)",
+          "summary": "Typical baseline methylenetetrahydrofolate reductase activity (~100%).",
+          "everyday": "Your body processes folate (vitamin B9) at normal speed—standard healthy meals cover your needs."
+        },
+        "AG": {
+          "impact": "moderate",
+          "label": "Heterozygous MTHFR C677T (~65% Activity)",
+          "summary": "Mildly reduced enzyme thermostability (A on + strand = coding 677T); usually benign when dietary folate intake is adequate.",
+          "everyday": "Your body converts folate slightly slower—eat natural folate foods regularly like spinach, romaine, asparagus, lentils, eggs, and liver."
+        },
+        "AA": {
+          "impact": "notable",
+          "label": "Homozygous MTHFR 677TT (~30% Activity)",
+          "summary": "Reduced conversion of 5,10-methylene-THF to 5-methyl-THF; can predispose to mildly elevated homocysteine when dietary folate/riboflavin is low.",
+          "everyday": "Your folate-processing enzyme runs at ~30% speed. Eat plenty of natural folate (dark leafy greens, lentils, eggs, liver) plus vitamin B2/riboflavin foods (red meat, eggs, dairy), which directly help stabilize this enzyme."
+        }
+      }
+    },
+    {
+      "rsid": "rs2282679",
+      "gene": "GC",
+      "chromosome": "4",
+      "position_grch37": 72608383,
+      "position_grch38": 71742666,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Vitamin D Binding Protein & Serum 25(OH)D Levels",
+      "evidence_level": "Research Association",
+      "clinvar_variation_id": null,
+      "study_basis": "SUNLIGHT Consortium and large serum 25(OH)D GWAS meta-analyses (>30,000 participants); reflects statistical population averages.",
+      "genotypes": {
+        "TT": {
+          "impact": "typical",
+          "label": "Typical Baseline Vitamin D Levels",
+          "summary": "Common reference genotype associated with average circulating 25-hydroxyvitamin D.",
+          "everyday": "Your vitamin D transport protein works typically—normal safe sunlight and vitamin D foods (fish, eggs) maintain levels well."
+        },
+        "GT": {
+          "impact": "moderate",
+          "label": "Slightly Lower Average Vitamin D (1 Risk Allele)",
+          "summary": "Heterozygous GC variant associated with modestly lower serum 25(OH)D levels.",
+          "everyday": "You are genetically prone to lower blood vitamin D, especially indoors or in winter. Get safe midday sunlight, eat salmon, sardines, and egg yolks, and consider checking your blood vitamin D level to see if a D3 supplement helps."
+        },
+        "GG": {
+          "impact": "notable",
+          "label": "Predisposition to Lower Circulating Vitamin D",
+          "summary": "Homozygous GC G allele strongly replicated in GWAS for lower baseline 25-hydroxyvitamin D, particularly in low-sunlight months.",
+          "everyday": "You are genetically prone to lower blood vitamin D, especially indoors or in winter. Get safe midday sunlight, eat salmon, sardines, and egg yolks, and ask your doctor to check your vitamin D blood level to see if a D3 supplement helps."
+        }
+      }
+    },
+    {
+      "rsid": "rs174547",
+      "gene": "FADS1",
+      "chromosome": "11",
+      "position_grch37": 61570783,
+      "position_grch38": 61803311,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Omega-3 / Omega-6 Fatty Acid Desaturase Conversion",
+      "evidence_level": "Research Association",
+      "clinvar_variation_id": null,
+      "study_basis": "CHARGE Consortium and multi-ancestry lipid-metabolomics GWAS studies of FADS1/FADS2 desaturase activity.",
+      "genotypes": {
+        "TT": {
+          "impact": "typical",
+          "label": "Higher Plant-to-Long-Chain PUFA Conversion",
+          "summary": "Higher delta-5 desaturase expression; more efficient endogenous conversion of plant ALA/LA precursors.",
+          "everyday": "Your body converts plant fats quickly—which also means excess omega-6 seed oils (soybean, corn, sunflower, safflower oil) get turned into inflammatory byproducts faster. Cut back on seed-oil fried/packaged foods and favor olive oil, butter/avocado oil, and whole fish."
+        },
+        "CT": {
+          "impact": "moderate",
+          "label": "Intermediate Fatty Acid Desaturase Activity",
+          "summary": "Moderate endogenous conversion of short-chain to long-chain omega-3/omega-6 fatty acids.",
+          "everyday": "Your body converts plant omega-3s (flax, chia) at medium speed, and high omega-6 seed oils compete for that same enzyme. Eat direct omega-3s like salmon, sardines, or pasture-raised eggs a couple times a week and keep seed oils moderate."
+        },
+        "CC": {
+          "impact": "moderate",
+          "label": "Lower Endogenous ALA-to-EPA Conversion",
+          "summary": "Reduced delta-5 desaturase activity; circulating EPA/DHA levels rely more directly on preformed dietary sources (e.g., fatty fish or algae oil).",
+          "everyday": "Your body is slow at turning plant oils (flax, chia, walnuts) into active brain/heart omega-3s, and omega-6 seed oils (corn, soybean, sunflower oil) clog that conversion further. Eat direct animal/marine omega-3s (salmon, mackerel, sardines, fish/algae oil, eggs) and minimize refined seed oils."
+        }
+      }
+    },
+    {
+      "rsid": "rs1800562",
+      "gene": "HFE",
+      "chromosome": "6",
+      "position_grch37": 26093141,
+      "position_grch38": 26092913,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Hereditary Hemochromatosis / Iron Overload (C282Y)",
+      "evidence_level": "ClinVar Pathogenic",
+      "clinvar_variation_id": 9,
+      "study_basis": "ClinVar Pathogenic variant and UK Biobank / clinical hemochromatosis cohorts; penetrance varies substantially by sex, age, and diet.",
+      "genotypes": {
+        "GG": {
+          "impact": "typical",
+          "label": "Non-Carrier (Normal HFE Position 282)",
+          "summary": "Does not carry the HFE p.Cys282Tyr iron-overload variant.",
+          "everyday": "Normal iron regulation here—eating red meat, steak, or spinach in normal amounts won't cause genetic iron overload (and red meat is a helpful bioavailable iron source if you ever run low)."
+        },
+        "AG": {
+          "impact": "moderate",
+          "label": "Heterozygous HFE C282Y Carrier",
+          "summary": "Single C282Y allele; rarely causes iron overload alone unless paired with H63D (rs1799945) as a compound heterozygote.",
+          "everyday": "You carry 1 copy of an iron-absorbing gene. Enjoy red meat in normal moderation, skip unnecessary iron supplements unless a blood test shows low iron, and check whether H63D is also present."
+        },
+        "AA": {
+          "impact": "notable",
+          "label": "Homozygous HFE C282Y (Hemochromatosis Risk)",
+          "summary": "Primary genotype associated with HFE hereditary hemochromatosis (excess dietary iron absorption; incomplete clinical penetrance - discuss ferritin/transferrin saturation screening with a clinician).",
+          "everyday": "Your gut absorbs too much iron from food and can build up excess iron in organs over time. Avoid iron pills and multivitamins with iron, go easy on heavy red meat and liver until a doctor checks a blood ferritin/iron panel, and ask if periodic blood donation makes sense."
+        }
+      }
+    },
+    {
+      "rsid": "rs1799945",
+      "gene": "HFE",
+      "chromosome": "6",
+      "position_grch37": 26091179,
+      "position_grch38": 26090951,
+      "category": "Food, Nutrition & Taste",
+      "trait": "Iron Absorption Modifier (HFE H63D)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 10,
+      "study_basis": "Clinical iron-overload cohort studies and ClinVar reviews; acts primarily as a mild modifier alongside C282Y.",
+      "genotypes": {
+        "CC": {
+          "impact": "typical",
+          "label": "Non-Carrier (Normal HFE Position 63)",
+          "summary": "Does not carry the HFE p.His63Asp variant.",
+          "everyday": "Normal iron absorption at this marker—no special red-meat or dietary iron restriction needed from H63D."
+        },
+        "CG": {
+          "impact": "typical",
+          "label": "Heterozygous HFE H63D Carrier",
+          "summary": "Common variant with minimal standalone risk unless combined with C282Y (rs1800562).",
+          "everyday": "Mild single-copy iron variant—usually harmless on its own unless paired with C282Y; avoid taking extra iron pills without a blood test."
+        },
+        "GG": {
+          "impact": "moderate",
+          "label": "Homozygous HFE H63D",
+          "summary": "Mildly increased iron indices in some individuals; very low penetrance for clinical iron overload.",
+          "everyday": "You tend to absorb slightly more dietary iron than average—avoid iron supplements unless a doctor confirms iron deficiency, and keep periodic routine bloodwork."
+        }
+      }
+    },
+    {
+      "rsid": "rs762551",
+      "gene": "CYP1A2",
+      "chromosome": "15",
+      "position_grch37": 75041917,
+      "position_grch38": 74749576,
+      "category": "Caffeine & Alcohol",
+      "trait": "Caffeine Metabolism Speed (CYP1A2*1F)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": null,
+      "study_basis": "Pharmacokinetic caffeine clearance studies and Cornelis et al. cardiovascular/coffee interaction cohorts.",
+      "genotypes": {
+        "AA": {
+          "impact": "typical",
+          "label": "Fast Caffeine Metabolizer",
+          "summary": "Hyper-inducible CYP1A2 activity; clears caffeine relatively quickly.",
+          "everyday": "You break down caffeine fast—a morning or early-afternoon coffee clears your system relatively quickly."
+        },
+        "AC": {
+          "impact": "moderate",
+          "label": "Intermediate / Slower Caffeine Metabolizer",
+          "summary": "One C allele; moderately slower hepatic caffeine clearance than AA.",
+          "everyday": "You clear caffeine at medium-slow speed—try finishing coffee or energy drinks by early afternoon (around 1-2 PM) so it doesn't hurt deep sleep."
+        },
+        "CC": {
+          "impact": "notable",
+          "label": "Slow Caffeine Metabolizer",
+          "summary": "Slower CYP1A2 caffeine breakdown; heavy caffeine intake may linger longer and affect sleep or blood pressure sensitivity.",
+          "everyday": "Caffeine stays in your bloodstream much longer—too much coffee can trigger jitters, wired sleep, or blood-pressure spikes. Stick to 1-2 cups in the morning and switch to decaf/herbal tea before noon."
+        }
+      }
+    },
+    {
+      "rsid": "rs1229984",
+      "gene": "ADH1B",
+      "chromosome": "4",
+      "position_grch37": 100239319,
+      "position_grch38": 99318162,
+      "category": "Caffeine & Alcohol",
+      "trait": "Alcohol-to-Acetaldehyde Conversion Speed (Arg48His)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": null,
+      "study_basis": "Cross-ancestry enzymatic and alcohol-consumption GWAS meta-analyses (strongest allele frequencies in East Asian and Middle Eastern cohorts).",
+      "genotypes": {
+        "CC": {
+          "impact": "typical",
+          "label": "Typical Ethanol Conversion Rate (Arg48/Arg48)",
+          "summary": "Standard ADH1B enzymatic conversion of ethanol to acetaldehyde (C on + strand = Arg48).",
+          "everyday": "Standard speed for the first step of breaking down alcohol—normal pacing and moderation apply."
+        },
+        "CT": {
+          "impact": "moderate",
+          "label": "Fast Ethanol Conversion (1 Copy of ADH1B*2 His48)",
+          "summary": "Rapidly converts ethanol into acetaldehyde (T on + strand = His48); protective against heavy drinking, may cause mild sensitivity.",
+          "everyday": "Your liver turns alcohol into irritating acetaldehyde very fast, so drinks can cause quicker warmth/flushing or faster hangover feelings—your body naturally nudges you to drink less."
+        },
+        "TT": {
+          "impact": "notable",
+          "label": "Ultra-Fast Ethanol Conversion (2 Copies of ADH1B*2 His48)",
+          "summary": "Very rapid acetaldehyde formation after alcohol intake; strong protective association against alcohol dependence and potential flushing discomfort.",
+          "everyday": "Your liver turns alcohol into irritating acetaldehyde extremely fast, so drinks can quickly trigger warmth, flushing, or hangover symptoms—your body strongly nudges you toward little or no alcohol."
+        }
+      }
+    },
+    {
+      "rsid": "rs671",
+      "gene": "ALDH2",
+      "chromosome": "12",
+      "position_grch37": 112241766,
+      "position_grch38": 111803962,
+      "category": "Caffeine & Alcohol",
+      "trait": "Alcohol Flush Reaction & Acetaldehyde Clearance (ALDH2*2)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 18390,
+      "study_basis": "Well-established metabolic enzyme deficiency studies and East Asian epidemiological cohorts linking ALDH2*2 + alcohol intake to acetaldehyde toxicity.",
+      "genotypes": {
+        "GG": {
+          "impact": "typical",
+          "label": "Normal Acetaldehyde Clearance",
+          "summary": "Functional mitochondrial ALDH2 enzyme clears toxic acetaldehyde normally.",
+          "everyday": "Your body clears toxic acetaldehyde from alcohol at normal speed (still keep alcohol moderate)."
+        },
+        "AG": {
+          "impact": "notable",
+          "label": "ALDH2*2 Alcohol Flush Carrier (Severely Reduced Clearance)",
+          "summary": "Dominant-negative loss of ALDH2 activity; acetaldehyde accumulates after alcohol consumption, causing facial flushing, rapid heartbeat, nausea, and elevated upper-aerodigestive risk with regular drinking.",
+          "everyday": "You have the 'alcohol flush' gene: toxic acetaldehyde builds up quickly when you drink, causing a red face, fast heartbeat, headache, or nausea. Regular drinking is much harsher on your throat and esophagus—best to avoid alcohol or keep it very rare."
+        },
+        "AA": {
+          "impact": "notable",
+          "label": "Homozygous ALDH2*2 (Minimal Acetaldehyde Clearance)",
+          "summary": "Near-complete deficiency of ALDH2 acetaldehyde detoxification; marked intolerance even to small amounts of alcohol.",
+          "everyday": "You have the strong double 'alcohol flush' genotype: even tiny amounts of alcohol cause toxic acetaldehyde buildup, flushing, racing heart, and nausea. Avoiding alcoholic drinks protects your long-term health."
+        }
+      }
+    },
+    {
+      "rsid": "rs429358",
+      "gene": "APOE",
+      "chromosome": "19",
+      "position_grch37": 45411941,
+      "position_grch38": 44908684,
+      "category": "Health & Disease Risk",
+      "trait": "APOE e4-Defining Variant (Lipids & Alzheimer's Susceptibility)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 17864,
+      "study_basis": "Multi-decade Alzheimer's Disease Genetics Consortium and lipid GWAS studies; effect sizes vary across ancestral backgrounds.",
+      "genotypes": {
+        "TT": {
+          "impact": "typical",
+          "label": "No APOE e4 Allele at Position 112 (Cys112/Cys112)",
+          "summary": "Non-e4 background (e3 or e2 depending on rs7412).",
+          "everyday": "You don't carry the APOE4 variant—your cholesterol response to dietary fat is closer to average (check your combined APOE profile above)."
+        },
+        "CT": {
+          "impact": "notable",
+          "label": "1 Copy of APOE e4-Defining C Allele",
+          "summary": "Carries one C (Arg112) allele (e3/e4 when rs7412 is CC, or e2/e4 when rs7412 is CT); associated with higher LDL cholesterol and ~2-3x late-onset Alzheimer's susceptibility in e3/e4.",
+          "everyday": "Carrying APOE4 means heavy saturated fats (lots of butter, fatty processed meats, fried foods) and refined sugar tend to push your 'bad' LDL cholesterol up more sharply. Lean toward olive oil, fatty fish (salmon/sardines), lean meats, berries, leafy greens, quality sleep, and regular cardio + lifting."
+        },
+        "CC": {
+          "impact": "notable",
+          "label": "2 Copies of APOE e4-Defining C Allele",
+          "summary": "Homozygous Arg112 (APOE e4/e4 when rs7412 is CC); associated with elevated LDL cholesterol and ~8-12x statistical susceptibility to late-onset Alzheimer's disease (a risk factor, not deterministic).",
+          "everyday": "Carrying two APOE4 copies makes heart- and brain-healthy habits extra valuable: swap heavy saturated fats (lots of butter, fatty processed meats, deep-fried foods) and added sugar for olive oil, fatty fish (salmon/sardines), lean meats, berries, leafy greens, deep sleep, and consistent exercise."
+        }
+      }
+    },
+    {
+      "rsid": "rs7412",
+      "gene": "APOE",
+      "chromosome": "19",
+      "position_grch37": 45412079,
+      "position_grch38": 44908822,
+      "category": "Health & Disease Risk",
+      "trait": "APOE e2-Defining Variant (Lipids & APOE Isoform)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 17848,
+      "study_basis": "Multi-cohort lipid metabolism and neurodegeneration genetic association studies.",
+      "genotypes": {
+        "CC": {
+          "impact": "typical",
+          "label": "No APOE e2 Allele at Position 158 (Arg158/Arg158)",
+          "summary": "Common e3 or e4 background depending on rs429358.",
+          "everyday": "Standard APOE background at this position (see combined APOE profile above)."
+        },
+        "CT": {
+          "impact": "typical",
+          "label": "1 Copy of APOE e2-Defining T Allele",
+          "summary": "Carries one T (Cys158) allele; associated with lower average LDL cholesterol and modestly lower Alzheimer's risk when paired with e3.",
+          "everyday": "One APOE2 copy often helps keep 'bad' LDL cholesterol slightly lower than average."
+        },
+        "TT": {
+          "impact": "moderate",
+          "label": "2 Copies of APOE e2-Defining T Allele (APOE e2/e2)",
+          "summary": "Homozygous e2 when rs429358 is TT; lower Alzheimer's susceptibility, with ~1-5% predisposition to Type III hyperlipoproteinemia (remnant hyperlipidemia).",
+          "everyday": "Two APOE2 copies usually keep LDL low, though refined sugars, alcohol, and ultra-processed carbs can spike blood triglycerides in a few percent of people—keep periodic lipid panels."
+        }
+      }
+    },
+    {
+      "rsid": "rs6025",
+      "gene": "F5",
+      "chromosome": "1",
+      "position_grch37": 169519049,
+      "position_grch38": 169549811,
+      "category": "Health & Disease Risk",
+      "trait": "Factor V Leiden Thrombophilia (Venous Clot Risk)",
+      "evidence_level": "ClinVar Pathogenic",
+      "clinvar_variation_id": 642,
+      "study_basis": "ClinVar Pathogenic thrombophilia variant established in coagulation and venous thromboembolism cohorts; interacts with clinical risk factors.",
+      "genotypes": {
+        "CC": {
+          "impact": "typical",
+          "label": "Normal Factor V (Non-Carrier)",
+          "summary": "Does not carry the Factor V Leiden clotting variant (C on + strand is wild-type Arg506; note GRCh37 reference assembly sequence happens to carry T, while C is normal wild-type).",
+          "everyday": "Normal blood-clotting result at this marker."
+        },
+        "CT": {
+          "impact": "notable",
+          "label": "Heterozygous Factor V Leiden Carrier",
+          "summary": "Activated protein C resistance (~4-7x relative risk of venous thromboembolism, amplified by combined oral contraceptives, pregnancy, surgery, or immobility; confirm clinically before medical decisions).",
+          "everyday": "Your blood has a higher genetic tendency to form clots in veins (like leg clots on long trips). Stand up and stretch every 1-2 hours on long flights or drives, stay hydrated, avoid smoking, and mention this to your doctor before estrogen birth control, pregnancy, or surgery (confirm with a clinical lab test)."
+        },
+        "TT": {
+          "impact": "notable",
+          "label": "Homozygous Factor V Leiden",
+          "summary": "Substantially increased relative risk (~20-80x) of venous thromboembolism; clinical laboratory confirmation recommended.",
+          "everyday": "Your blood has a substantially higher genetic tendency to form vein clots. Confirm with a real clinical blood test, move/stretch regularly during travel, avoid smoking, and always tell doctors before surgery, pregnancy, or hormone medications."
+        }
+      }
+    },
+    {
+      "rsid": "rs1799963",
+      "gene": "F2",
+      "chromosome": "11",
+      "position_grch37": 46761055,
+      "position_grch38": 46739505,
+      "category": "Health & Disease Risk",
+      "trait": "Prothrombin G20210A Thrombophilia (Venous Clot Risk)",
+      "evidence_level": "ClinVar Pathogenic",
+      "clinvar_variation_id": 13310,
+      "study_basis": "ClinVar Pathogenic thrombophilia variant established in clinical thrombosis case-control studies.",
+      "genotypes": {
+        "GG": {
+          "impact": "typical",
+          "label": "Normal Prothrombin (Non-Carrier)",
+          "summary": "Does not carry the F2 G20210A variant.",
+          "everyday": "Normal blood-clotting result at this marker."
+        },
+        "AG": {
+          "impact": "notable",
+          "label": "Heterozygous Prothrombin G20210A Carrier",
+          "summary": "Elevated prothrombin levels (~2-4x relative risk of venous thromboembolism; confirm clinically if relevant).",
+          "everyday": "Your blood has a higher genetic tendency to form clots in veins (like leg clots on long trips). Stand up and stretch every 1-2 hours on long flights or drives, stay hydrated, avoid smoking, and mention this to your doctor before estrogen birth control, pregnancy, or surgery (confirm with a clinical lab test)."
+        },
+        "AA": {
+          "impact": "notable",
+          "label": "Homozygous Prothrombin G20210A",
+          "summary": "Markedly increased venous thromboembolism susceptibility; clinical confirmation recommended.",
+          "everyday": "Your blood has a markedly higher genetic tendency to form vein clots. Confirm with a real clinical lab test, stay active and hydrated on long trips, avoid smoking, and inform your doctor before surgery or hormone treatments."
+        }
+      }
+    },
+    {
+      "rsid": "rs7903146",
+      "gene": "TCF7L2",
+      "chromosome": "10",
+      "position_grch37": 114758349,
+      "position_grch38": 112998590,
+      "category": "Health & Disease Risk",
+      "trait": "Type 2 Diabetes Susceptibility",
+      "evidence_level": "Research Association",
+      "clinvar_variation_id": null,
+      "study_basis": "DIAGRAM and multi-ancestry Type 2 Diabetes GWAS meta-analyses (>100,000 participants); statistical susceptibility only, strongly modulated by lifestyle.",
+      "genotypes": {
+        "CC": {
+          "impact": "typical",
+          "label": "Baseline TCF7L2 Glucose-Regulation Risk",
+          "summary": "Common lower-risk genotype at the TCF7L2 locus.",
+          "everyday": "Baseline genetic blood-sugar handling—standard balanced whole-food meals work well."
+        },
+        "CT": {
+          "impact": "moderate",
+          "label": "Moderately Increased T2D Susceptibility (1 Risk Allele)",
+          "summary": "~1.4x statistical odds for Type 2 diabetes via incretin/insulin-secretion signaling; diet, weight, and physical activity remain primary drivers.",
+          "everyday": "Your body handles big sugar and white-carb spikes less smoothly over time. Cut sugary sodas/juices and refined flour, pair carbs with protein (meat, fish, eggs) and fiber, build muscle, and take a 10-minute walk after big meals."
+        },
+        "TT": {
+          "impact": "notable",
+          "label": "Elevated Statistical T2D Susceptibility (2 Risk Alleles)",
+          "summary": "Strongest common GWAS risk genotype for Type 2 diabetes (~2.0x odds); strongly modifiable through lifestyle.",
+          "everyday": "Your body handles big sugar and white-carb spikes less smoothly over time. Cut sugary sodas/juices and refined flour, pair carbs with protein (meat, fish, eggs) and fiber, build muscle, and take a 10-minute walk after big meals."
+        }
+      }
+    },
+    {
+      "rsid": "rs1333049",
+      "gene": "CDKN2B-AS1 (9p21.3)",
+      "chromosome": "9",
+      "position_grch37": 22125503,
+      "position_grch38": 22125504,
+      "category": "Health & Disease Risk",
+      "trait": "Coronary Artery Disease Susceptibility (9p21 Locus)",
+      "evidence_level": "Research Association",
+      "clinvar_variation_id": null,
+      "study_basis": "CARDIoGRAMplusC4D coronary artery disease GWAS meta-analyses (>100,000 participants); statistical population odds, not deterministic.",
+      "genotypes": {
+        "GG": {
+          "impact": "typical",
+          "label": "Baseline 9p21 Cardiovascular Risk",
+          "summary": "Lower-risk genotype at chromosome 9p21.3.",
+          "everyday": "Typical baseline heart risk at this marker."
+        },
+        "CG": {
+          "impact": "moderate",
+          "label": "Moderately Increased 9p21 CAD Risk (1 C Allele)",
+          "summary": "~1.25-1.3x statistical odds for coronary artery disease; standard heart-health habits apply.",
+          "everyday": "You carry a common heart-health risk marker that acts separately from cholesterol. Prioritize daily brisk walking/cardio, not smoking, good blood pressure, whole foods, and routine checkups."
+        },
+        "CC": {
+          "impact": "notable",
+          "label": "Elevated 9p21 CAD Susceptibility (2 C Alleles)",
+          "summary": "~1.6-1.9x statistical odds at the 9p21 locus independent of traditional lipid markers.",
+          "everyday": "You carry two copies of a common heart-health risk marker that acts separately from cholesterol. Prioritize daily brisk walking/cardio, not smoking, healthy blood pressure, whole foods, and regular doctor checkups."
+        }
+      }
+    },
+    {
+      "rsid": "rs9939609",
+      "gene": "FTO",
+      "chromosome": "16",
+      "position_grch37": 53820527,
+      "position_grch38": 53786615,
+      "category": "Health & Disease Risk",
+      "trait": "Appetite Regulation & BMI Predisposition",
+      "evidence_level": "Research Association",
+      "clinvar_variation_id": null,
+      "study_basis": "GIANT Consortium BMI GWAS meta-analyses (>100,000 participants) and physical-activity interaction studies.",
+      "genotypes": {
+        "TT": {
+          "impact": "typical",
+          "label": "Baseline FTO Appetite/BMI Genotype",
+          "summary": "Lower-risk genotype for FTO-associated weight gain.",
+          "everyday": "Typical fullness signaling after meals."
+        },
+        "AT": {
+          "impact": "moderate",
+          "label": "1 Copy of FTO A Allele",
+          "summary": "Associated with slightly reduced satiety signaling (~1.2-1.5 kg higher average adult weight in population studies; effect blunted by regular exercise).",
+          "everyday": "Your brain's 'I'm full' signal can trigger slower after ultra-processed snacks. Center meals around high-satiety protein (meat, fish, eggs, Greek yogurt) and whole-food fiber, and stay active—regular exercise cancels out most of this gene's effect."
+        },
+        "AA": {
+          "impact": "moderate",
+          "label": "2 Copies of FTO A Allele",
+          "summary": "Associated with ~3 kg higher average weight in GWAS cohorts; physical activity attenuates most of this statistical effect.",
+          "everyday": "Your brain's 'I'm full' signal can trigger slower after ultra-processed snacks. Center meals around high-satiety protein (meat, fish, eggs, Greek yogurt) and whole-food fiber, and stay active—regular exercise cancels out most of this gene's effect."
+        }
+      }
+    },
+    {
+      "rsid": "rs4244285",
+      "gene": "CYP2C19",
+      "chromosome": "10",
+      "position_grch37": 96541616,
+      "position_grch38": 94781859,
+      "category": "Pharmacogenomics",
+      "trait": "Clopidogrel, PPIs & SSRIs Loss-of-Function (CYP2C19*2)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 16892,
+      "study_basis": "CPIC Level A clinical pharmacogenomics guidelines and FDA drug labeling for CYP2C19-metabolized drugs.",
+      "genotypes": {
+        "GG": {
+          "impact": "typical",
+          "label": "CYP2C19*2 Loss-of-Function Not Detected",
+          "summary": "Normal splicing at the *2 locus (note: arrays do not test all rare CYP2C19 star alleles).",
+          "everyday": "Standard drug processing is expected at this marker for blood thinners (Plavix), reflux pills, and SSRIs."
+        },
+        "AG": {
+          "impact": "notable",
+          "label": "CYP2C19 Intermediate Metabolizer (*2 Carrier)",
+          "summary": "Reduced bioactivation of clopidogrel (Plavix) - CPIC guidelines note reduced antiplatelet effect - and slower clearance of citalopram/escitalopram and PPIs.",
+          "everyday": "Your liver activates the heart blood thinner Plavix (clopidogrel) more weakly and clears certain reflux pills (omeprazole/Prilosec) and antidepressants (Lexapro/Celexa) more slowly. Share this with your doctor before changing or starting these prescriptions (never stop prescribed meds on your own)."
+        },
+        "AA": {
+          "impact": "notable",
+          "label": "CYP2C19 Poor Metabolizer (*2/*2)",
+          "summary": "Markedly impaired activation of clopidogrel and reduced clearance of CYP2C19-metabolized antidepressants and PPIs; clinical pharmacogenomic confirmation advised before prescribing changes.",
+          "everyday": "Your liver barely activates the blood thinner Plavix (clopidogrel) and clears some reflux pills (omeprazole/Prilosec) and SSRIs (Lexapro/Celexa) much more slowly. Show this to your doctor for clinical testing so they can choose the safest medication or dose (never stop prescribed meds on your own)."
+        }
+      }
+    },
+    {
+      "rsid": "rs12248560",
+      "gene": "CYP2C19",
+      "chromosome": "10",
+      "position_grch37": 96521657,
+      "position_grch38": 94761900,
+      "category": "Pharmacogenomics",
+      "trait": "Clopidogrel, PPIs & SSRIs Rapid Metabolism (CYP2C19*17)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 16904,
+      "study_basis": "CPIC Level A clinical pharmacogenomics guidelines (CYP2C19 ultrarapid/rapid metabolizer allele).",
+      "genotypes": {
+        "CC": {
+          "impact": "typical",
+          "label": "Normal CYP2C19 Promoter (No *17 Allele)",
+          "summary": "Baseline CYP2C19 transcription rate.",
+          "everyday": "Standard speed at this drug-processing marker."
+        },
+        "CT": {
+          "impact": "moderate",
+          "label": "CYP2C19 Rapid Metabolizer (*17 Carrier)",
+          "summary": "Increased CYP2C19 transcription (when no loss-of-function allele is present); faster clearance of omeprazole/pantoprazole and escitalopram/sertraline.",
+          "everyday": "Unless you also carry a slow CYP2C19*2 copy, your body clears acid-reflux pills (omeprazole/Prilosec) and certain antidepressants (Lexapro/Zoloft) faster—standard doses can sometimes wear off sooner (check with your doctor before any changes)."
+        },
+        "TT": {
+          "impact": "notable",
+          "label": "CYP2C19 Ultrarapid Metabolizer (*17/*17)",
+          "summary": "Accelerated metabolism of PPIs and certain SSRIs/tricyclics, which may lower plasma exposure at standard doses.",
+          "everyday": "Your body burns through acid-reflux pills (omeprazole/Prilosec) and several antidepressants (Lexapro/Zoloft) very fast, so regular doses might be less effective—mention this to your doctor (never change prescriptions on your own)."
+        }
+      }
+    },
+    {
+      "rsid": "rs4149056",
+      "gene": "SLCO1B1",
+      "chromosome": "12",
+      "position_grch37": 21331549,
+      "position_grch38": 21178615,
+      "category": "Pharmacogenomics",
+      "trait": "Simvastatin / Statin Myopathy Risk (SLCO1B1*5)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 17655,
+      "study_basis": "SEARCH trial and CPIC Level A clinical pharmacogenomics guideline for statin-associated musculoskeletal symptoms.",
+      "genotypes": {
+        "TT": {
+          "impact": "typical",
+          "label": "Normal SLCO1B1 Hepatic Statin Uptake",
+          "summary": "Baseline OATP1B1 transporter function; typical statin muscle-symptom risk.",
+          "everyday": "Normal liver uptake of cholesterol statin medications—typical risk of statin muscle soreness."
+        },
+        "CT": {
+          "impact": "notable",
+          "label": "Decreased SLCO1B1 Function (1 C Allele)",
+          "summary": "Higher systemic simvastatin plasma levels and increased risk of statin-associated muscle symptoms (CPIC Level A).",
+          "everyday": "High doses of certain cholesterol statins (especially simvastatin) can build up in your blood and cause muscle aches—if you ever need a statin, show this to your doctor so they can pick a gentler option or dose (never stop prescribed meds on your own)."
+        },
+        "CC": {
+          "impact": "notable",
+          "label": "Poor SLCO1B1 Function (2 C Alleles)",
+          "summary": "Markedly increased simvastatin exposure and myopathy risk at higher doses; CPIC guidelines recommend lower dose or alternative statin (confirm clinically).",
+          "everyday": "Simvastatin and some cholesterol statins stay much higher in your bloodstream, raising the chance of muscle aches or soreness—show this to your doctor before taking statins so they can pick a safer alternative or dose (never stop prescribed meds on your own)."
+        }
+      }
+    },
+    {
+      "rsid": "rs9923231",
+      "gene": "VKORC1",
+      "chromosome": "16",
+      "position_grch37": 31107689,
+      "position_grch38": 31096368,
+      "category": "Pharmacogenomics",
+      "trait": "Warfarin Dose Sensitivity (VKORC1 -1639G>A)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 16154,
+      "study_basis": "IWPC multi-ethnic warfarin dosing consortium and CPIC Level A clinical guideline.",
+      "genotypes": {
+        "CC": {
+          "impact": "typical",
+          "label": "Standard VKORC1 Expression (-1639GG)",
+          "summary": "Typical warfarin target sensitivity (C on + strand = -1639G).",
+          "everyday": "Typical genetic sensitivity if you ever take the blood thinner warfarin."
+        },
+        "CT": {
+          "impact": "moderate",
+          "label": "Increased Warfarin Sensitivity (1 T Allele)",
+          "summary": "Reduced VKORC1 promoter activity (T on + strand = -1639A); associated with lower average warfarin maintenance dose requirements.",
+          "everyday": "You are more sensitive to the prescription blood thinner warfarin—if ever prescribed it, your doctor may need a lower starting dose to avoid easy bruising or bleeding (never adjust doses on your own)."
+        },
+        "TT": {
+          "impact": "notable",
+          "label": "High Warfarin Sensitivity (2 T Alleles)",
+          "summary": "Markedly lower VKORC1 expression; significantly lower warfarin doses are typically required to prevent over-anticoagulation (CPIC Level A).",
+          "everyday": "You are highly sensitive to the blood thinner warfarin—standard doses could thin your blood too much. Tell your doctor before starting warfarin (never alter prescriptions on your own)."
+        }
+      }
+    },
+    {
+      "rsid": "rs1799853",
+      "gene": "CYP2C9",
+      "chromosome": "10",
+      "position_grch37": 96702047,
+      "position_grch38": 94942290,
+      "category": "Pharmacogenomics",
+      "trait": "Warfarin, Phenytoin & NSAID Metabolism (CYP2C9*2)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 8308,
+      "study_basis": "CPIC Level A clinical pharmacogenomics guidelines for warfarin, phenytoin, and CYP2C9-cleared NSAIDs.",
+      "genotypes": {
+        "CC": {
+          "impact": "typical",
+          "label": "CYP2C9*2 Variant Not Detected",
+          "summary": "Normal enzyme sequence at the *2 position.",
+          "everyday": "Normal processing at this marker for common pain relievers (like ibuprofen) and blood thinners."
+        },
+        "CT": {
+          "impact": "moderate",
+          "label": "Decreased CYP2C9 Activity (*2 Carrier)",
+          "summary": "~30% lower activity on this copy; slower clearance of S-warfarin, phenytoin, and NSAIDs (celecoxib, ibuprofen).",
+          "everyday": "Your liver clears certain pain relievers (ibuprofen/Advil, celecoxib) and prescription drugs like warfarin a bit slower—use the lowest helpful NSAID dose and share this with your doctor if prescribed warfarin."
+        },
+        "TT": {
+          "impact": "notable",
+          "label": "Homozygous CYP2C9*2/*2 (Intermediate/Poor Clearance)",
+          "summary": "Reduced CYP2C9 drug clearance; lower warfarin/phenytoin dosing often indicated clinically.",
+          "everyday": "Your liver clears NSAID pain relievers (ibuprofen, celecoxib), phenytoin, and warfarin significantly slower—avoid heavy NSAID use and tell your doctor before taking warfarin or seizure medications."
+        }
+      }
+    },
+    {
+      "rsid": "rs1057910",
+      "gene": "CYP2C9",
+      "chromosome": "10",
+      "position_grch37": 96741053,
+      "position_grch38": 94981296,
+      "category": "Pharmacogenomics",
+      "trait": "Warfarin, Phenytoin & NSAID Metabolism (CYP2C9*3)",
+      "evidence_level": "Well-Established",
+      "clinvar_variation_id": 8309,
+      "study_basis": "CPIC Level A clinical pharmacogenomics guidelines for warfarin, phenytoin, and CYP2C9-cleared NSAIDs.",
+      "genotypes": {
+        "AA": {
+          "impact": "typical",
+          "label": "CYP2C9*3 Variant Not Detected",
+          "summary": "Normal enzyme sequence at the *3 position.",
+          "everyday": "Normal processing at this marker for common pain relievers (like ibuprofen) and blood thinners."
+        },
+        "AC": {
+          "impact": "notable",
+          "label": "Substantially Decreased CYP2C9 Activity (*3 Carrier)",
+          "summary": "~70-80% reduced activity on the *3 allele; slower clearance of warfarin, phenytoin, and several NSAIDs.",
+          "everyday": "Your liver clears NSAID pain relievers (ibuprofen/Advil, celecoxib, naproxen) and prescription warfarin much slower, raising stomach-irritation or dosing sensitivity—avoid frequent high-dose NSAIDs and tell your doctor before warfarin."
+        },
+        "CC": {
+          "impact": "notable",
+          "label": "CYP2C9 Poor Metabolizer (*3/*3)",
+          "summary": "Markedly impaired metabolism of warfarin, phenytoin, and CYP2C9-cleared NSAIDs; elevated bleeding/toxicity risk at standard doses.",
+          "everyday": "Your liver clears NSAID pain relievers (ibuprofen, celecoxib), phenytoin, and warfarin very slowly—check with a doctor or pharmacist before regular NSAID painkillers and confirm clinically before warfarin."
+        }
+      }
+    },
+    {
+      "rsid": "rs3918290",
+      "gene": "DPYD",
+      "chromosome": "1",
+      "position_grch37": 97915614,
+      "position_grch38": 97450058,
+      "category": "Pharmacogenomics",
+      "trait": "Fluoropyrimidine (5-FU / Capecitabine) Toxicity (DPYD*2A)",
+      "evidence_level": "ClinVar Pathogenic",
+      "clinvar_variation_id": 15335,
+      "study_basis": "CPIC Level A oncology pharmacogenomics guideline and ClinVar Pathogenic variant review.",
+      "genotypes": {
+        "CC": {
+          "impact": "typical",
+          "label": "DPYD*2A Variant Not Detected",
+          "summary": "Does not carry the c.1905+1G>A (+ strand C>T) splice-site mutation (note: does not exclude other DPYD variants).",
+          "everyday": "This specific chemotherapy-toxicity variant was not detected (still requires clinical oncology testing if ever needed)."
+        },
+        "CT": {
+          "impact": "notable",
+          "label": "Heterozygous DPYD*2A Carrier (Partial DPD Deficiency)",
+          "summary": "High risk of severe toxicity from 5-fluorouracil or capecitabine chemotherapy (CPIC Level A); requires clinical confirmation before oncology dosing.",
+          "everyday": "Important medical flag if cancer treatment is ever needed: your body breaks down specific chemotherapy drugs (5-FU and capecitabine) slowly, risking severe side effects—verify with a hospital lab test before any oncology treatment."
+        },
+        "TT": {
+          "impact": "notable",
+          "label": "Homozygous DPYD*2A (Complete DPD Deficiency)",
+          "summary": "Fluoropyrimidine chemotherapies carry life-threatening toxicity risk; clinical confirmation mandatory.",
+          "everyday": "Critical medical flag if cancer treatment is ever needed: your body cannot safely break down 5-FU or capecitabine chemotherapy—confirm with a clinical lab test immediately before any oncology treatment."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+name: Build Windows Executable
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows-exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.9
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+      - name: Run unit tests
+        run: python -m unittest discover -s src/tests -t src -v
+      - name: Install PyInstaller (build-time only)
+        run: python -m pip install --upgrade pip pyinstaller
+      - name: Build LocalDNAAnalyzer.exe
+        run: python src/build_exe.py
+      - name: Smoke-test LocalDNAAnalyzer.exe CLI HTML generation
+        shell: pwsh
+        run: |
+          $p = Start-Process -FilePath ".\LocalDNAAnalyzer.exe" -ArgumentList "src\tests\sample_myheritage.csv","-o","exe_smoke.html" -Wait -PassThru
+          if ($p.ExitCode -ne 0 -or -not (Test-Path exe_smoke.html)) { throw "exe_smoke.html was not created" }
+          Remove-Item exe_smoke.html
+      - name: Upload LocalDNAAnalyzer.exe artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: LocalDNAAnalyzer-windows-x64
+          path: LocalDNAAnalyzer.exe
+      - name: Publish LocalDNAAnalyzer.exe to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: pwsh
+        run: |
+          $tag = "${{ github.ref_name }}"
+          gh release create $tag LocalDNAAnalyzer.exe --title "Local DNA Analyzer $tag" --generate-notes
