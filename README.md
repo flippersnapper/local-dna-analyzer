@@ -7,6 +7,9 @@ A 100% local, zero-dependency Python app & standalone Windows `.exe` that analyz
 - **Zero runtime dependencies** (100% Python 3.9+ standard library—easy to audit inside `src/`)
 - **Universal provider support** (MyHeritage, 23andMe, AncestryDNA, FamilyTreeDNA, LivingDNA, VCF, and direct `.zip`/`.gz` archives) with **dual-assembly `GRCh37` + `GRCh38` ClinVar** support
 
+![Local Privacy-First DNA Analyzer — Plain-English Food & Nutrition Guide](.github/assets/desktop-food-guide.jpg)
+*100% offline desktop terminal running on synthetic [sample_myheritage.csv](src/tests/sample_myheritage.csv) data — zero uploads, zero open ports.*
+
 ---
 
 ## Instant Start (No IT Skills Needed — Windows)
@@ -22,6 +25,14 @@ You do **not** need Python, coding tools, or the command line:
 3. Optional: Click **`UPDATE CLINVAR DB`** to download public NCBI ClinVar clinical variants locally, or click **`SAVE HTML REPORT...`** to export a standalone offline report (`connect-src 'none'`).
 
 > **Note about Windows SmartScreen:** Because `LocalDNAAnalyzer.exe` is an unsigned open-source binary, Windows Defender SmartScreen may show *"Windows protected your PC"*. Click **More info -> Run anyway**—or audit the source in `src/` and build the `.exe` yourself using the steps below.
+
+---
+
+## More Screenshots (Synthetic Sample Data)
+
+![Local Privacy-First DNA Analyzer — Coffee, Alcohol & Daily Health Checks](.github/assets/desktop-health-guide.jpg)
+
+Want to see what the exported standalone report looks like? [View Full Exported Offline HTML Report Preview (PDF)](.github/assets/sample-report-preview.pdf) *(generated from synthetic sample data; exported `.html` reports enforce `connect-src 'none'`)*.
 
 ---
 
